@@ -1,0 +1,69 @@
+[
+  {
+    "id": "sillag",
+    "title": "Sillag",
+    "description": "A decentralized ecosystem that leverages smart contracts to help researchers tokenize and verify their work, ensuring immutable ownership and intellectual property protection.",
+    "techStack": ["Next.js", "React", "Tailwind CSS", "TypeScript", "Git", "GitHub"],
+    "completionDate": "February 12 to April 15, 2026",
+    "category": "Web App",
+    "role": "Front End",
+    "image": "/Sillag.jpg",
+    "longDescription": "Sillag is a visionary decentralized platform built for academic and independent researchers. By leveraging Ethereum smart contracts, it allows creators to securely tokenize their research papers, datasets, and intellectual property. This ensures immutable proof of ownership, timestamps discoveries, and creates a transparent ecosystem for peer review and collaboration without the need for traditional publishing gatekeepers.",
+    "contribution": [
+      "Decentralized IP tokenization using ERC-721 smart contracts",
+      "Immutable proof of discovery and timestamping on the blockchain",
+      "Integrated peer-to-peer verification and review system",
+      "Modern, responsive web interface built with Next.js and Tailwind CSS"
+    ]
+  },
+  {
+    "id": "attendancesync",
+    "title": "AttendanceSync",
+    "description": "A robust Discord Bot designed for automated server-side attendance tracking and daily reporting.",
+    "techStack": ["Node.js", "Discord.js", "TypeScript", "MongoDB", "Git", "GitHub"],
+    "completionDate": "April 21 to April 24, 2026",
+    "category": "Discord Bot",
+    "role": "Full Stack",
+    "image": "/AttendanceSync.png",
+    "longDescription": "AttendanceSync is an enterprise-grade Discord bot designed to completely automate server-side attendance tracking. Built with TypeScript and Node.js for high reliability, it replaces manual roll calls with seamless, command-driven logging. It features automated daily digests, CSV reporting for administrators, and an intuitive dashboard interface directly within Discord.",
+    "contribution": [
+      "Automated daily attendance tracking with instant feedback",
+      "Scheduled EOD (End of Day) reporting digests via cron jobs",
+      "Administrative CSV data export for external processing",
+      "Robust error handling and auto-recovery for continuous uptime"
+    ]
+  },
+  {
+    "id": "promptgraph",
+    "title": "Promptgraph",
+    "description": "An all-in-one analytics suite bridging the gap between AI transparency, data reliability, and collaborative enterprise operations.",
+    "techStack": ["System Auditing", "Next.js", "React", "MongoDB", "TypeScript", "Claude AI", "GitHub"],
+    "completionDate": "April 16 to May 16, 2026",
+    "category": "Web App",
+    "role": "QA",
+    "image": "/promptgraph.png",
+    "longDescription": "As part of the Promptgraph team, I focused on ensuring the highest standards of data integrity and system reliability. My primary responsibility involved the rigorous auditing of data flows between the AI operations and the analytics dashboard. I specialized in identifying complex data discrepancies and working closely with the engineering team to implement robust validation logic, ensuring that enterprise users could rely on the telemetry for critical decision-making.",
+    "contribution": [
+      "Conducted deep-dive auditing to identify and resolve critical data discrepancies within the analytics suite",
+      "Developed systematic validation checks to ensure data consistency across the dashboard",
+      "Collaborated with developers to optimize data synchronization and reduce latency in real-time reporting"
+    ]
+  },
+  {
+    "id": "cabbage-farm",
+    "title": "Cabbage Farm",
+    "description": "An Ethereum-based NFT dApp featuring seamless Coinbase Wallet integration and incentivized yield-farming mechanics.",
+    "techStack": ["React", "Next.js", "Tailwind CSS", "TypeScript", "Node.js", "Git", "GitHub"],
+    "completionDate": "March 19 to March 22, 2026",
+    "category": "Web App",
+    "role": "Full Stack",
+    "image": "/Cabbage Farm.png",
+    "longDescription": "Cabbage Farm is an interactive decentralized application (dApp) operating on the Ethereum blockchain. Designed to gamify the DeFi experience, it integrates seamlessly with Coinbase Wallet to allow users to participate in yield-farming mechanics. Users can mint, trade, and stake NFT assets within a playful, beautifully designed interface.",
+    "contribution": [
+      "Seamless integration with Coinbase Wallet and standard Web3 providers",
+      "Incentivized yield-farming and staking mechanics",
+      "Sleek, responsive UI crafted with React and Tailwind CSS",
+      "Real-time blockchain state synchronization"
+    ]
+  }
+]
