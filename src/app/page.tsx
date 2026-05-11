@@ -3,8 +3,13 @@ import { Badge } from "@/components/atoms/Badge";
 import projectsData from "@/data/projects.json";
 import { ProjectCard } from "@/components/molecules/ProjectCard";
 import { Project } from "@/types";
-import { ImageCarousel } from "@/components/molecules/ImageCarousel";
 import { ScrollReveal } from "@/components/atoms/ScrollReveal";
+import dynamic from "next/dynamic";
+import Image from "next/image";
+
+const ImageCarousel = dynamic(() => import("@/components/molecules/ImageCarousel").then(mod => mod.ImageCarousel), {
+  loading: () => <div className="w-full h-[400px] bg-card/10 animate-pulse rounded-2xl"></div>,
+});
 import { 
   SiFlutter, SiDart, SiReact, SiNextdotjs, SiTypescript, 
   SiTailwindcss, SiHtml5, SiCss, SiNodedotjs, SiMongodb, 
@@ -21,15 +26,29 @@ export default function Home() {
       {/* Hero Section */}
       <section className="relative flex flex-col items-center justify-center text-center pt-48 pb-32 px-6 overflow-hidden w-full min-h-screen border-b border-card-border/30">
         {/* Video Background */}
+        {/* Video Background - Optimized for desktop, hidden on mobile for performance */}
         <video 
           autoPlay 
           loop 
           muted 
           playsInline 
-          className="absolute inset-0 w-full h-full object-cover -z-20 opacity-80 dark:opacity-60"
+          poster="/hero-poster.png"
+          preload="none"
+          className="absolute inset-0 w-full h-full object-cover -z-20 opacity-80 dark:opacity-60 hidden md:block"
         >
           <source src="/hero-bg.mp4" type="video/mp4" />
         </video>
+
+        {/* Static Background Image - Shown on mobile for performance */}
+        <div className="absolute inset-0 -z-20 md:hidden overflow-hidden">
+          <Image 
+            src="/hero-poster.png" 
+            alt="Hero Background" 
+            fill 
+            priority
+            className="object-cover opacity-80 dark:opacity-60"
+          />
+        </div>
         
         {/* Uniform Overlay for Readability */}
         <div className="absolute inset-0 bg-background/40 -z-10 pointer-events-none"></div>

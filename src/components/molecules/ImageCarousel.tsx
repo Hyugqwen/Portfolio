@@ -1,6 +1,7 @@
 "use client";
 
 import { useState, useEffect } from "react";
+import Image from "next/image";
 
 const images = [
   { src: "/cat1.jpg", alt: "Gallery Image 1" },
@@ -46,10 +47,13 @@ export function ImageCarousel() {
               className={`absolute inset-0 bg-card overflow-hidden group transition-all duration-1000 ease-in-out ${stateClasses}`}
               style={{ clipPath }}
             >
-              <img
+              <Image
                 src={image.src}
                 alt={image.alt}
-                className="w-full h-full object-cover bg-background/50 transition-transform duration-[10s] ease-linear group-hover:scale-110"
+                fill
+                sizes="(max-width: 1024px) 100vw, 40vw"
+                priority={index === 0}
+                className="object-cover bg-background/50 transition-transform duration-[10s] ease-linear group-hover:scale-110"
               />
             </div>
           );
